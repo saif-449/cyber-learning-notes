@@ -29,9 +29,24 @@ Types: LAN (small area, like home/office), WAN (large area, like the internet), 
 | Web, email, file transfer | Video streaming, gaming, DNS |
 
 ## Ports
-- Ports identify which service on a device should receive data.
-- Well-known ports: 80 HTTP, 443 HTTPS, 22 SSH, 21 FTP, 25 SMTP, 53 DNS, 3306 MySQL.
-- Total ports: 0–65535.
+- An IP address identifies the device; a port identifies which service on that device should receive the data.
+- Think of it like a building (IP) and a room number (port).
+- Total ports: 0–65535. Ports 0–1023 are the well-known ports for common services.
+
+Common ports I should recognise:
+
+| Port | Service | TCP/UDP | What it does |
+|---|---|---|---|
+| 21 | FTP | TCP | File transfer (old, not encrypted) |
+| 22 | SSH | TCP | Secure remote login to a Linux/server machine |
+| 25 | SMTP | TCP | Sending email |
+| 53 | DNS | UDP (TCP for large replies) | Domain name → IP lookup |
+| 80 | HTTP | TCP | Websites without encryption |
+| 443 | HTTPS | TCP | Websites with encryption (TLS) |
+| 3306 | MySQL | TCP | MySQL database |
+| 3389 | RDP | TCP | Windows remote desktop |
+
+Why this matters for security learning: every open port means a service is listening, and every listening service is something that must be kept updated and configured safely. An open port by itself is not a problem — an old, unpatched, or wrongly exposed service behind it can be.
 
 ## OSI Model (7 Layers)
 1. Physical — cables, signals
@@ -68,4 +83,4 @@ netstat -an            # open ports and connections
 ```
 
 ---
-*Notes from my Networking Fundamentals learning. Next: Linux basics, then Python.*
+*Notes from my Networking Fundamentals learning. Linux basics and Python basics are done too — see the linux and python folders.*
