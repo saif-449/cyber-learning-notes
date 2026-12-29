@@ -17,9 +17,40 @@ age = int(input("Enter age: "))   # input() always returns str
 ```
 
 ## Operators
-- Arithmetic: `+  -  *  /  //  %  **`
-- Comparison: `==  !=  >  <  >=  <=`
-- Logical: `and  or  not`
+
+### Arithmetic
+| Operator | Meaning | Example | Result |
+|---|---|---|---|
+| `+` | Addition | `7 + 2` | `9` |
+| `-` | Subtraction | `7 - 2` | `5` |
+| `*` | Multiplication | `7 * 2` | `14` |
+| `/` | Division (always float) | `7 / 2` | `3.5` |
+| `//` | Floor division (whole part only) | `7 // 2` | `3` |
+| `%` | Remainder (modulus) | `7 % 2` | `1` |
+| `**` | Power | `7 ** 2` | `49` |
+
+Easy way to remember `/`, `//`, `%` together: `7 / 2 = 3.5`, the whole part is `7 // 2 = 3`, and what is left over is `7 % 2 = 1`.
+`%` is very useful for checking even/odd: `n % 2 == 0` means even.
+
+### Comparison (result is True/False)
+| Operator | Meaning | Example |
+|---|---|---|
+| `==` | Equal to | `5 == 5` → `True` |
+| `!=` | Not equal to | `5 != 3` → `True` |
+| `>` / `<` | Greater / less than | `5 > 3` → `True` |
+| `>=` / `<=` | Greater-or-equal / less-or-equal | `5 >= 5` → `True` |
+
+Note: `=` assigns a value, `==` compares two values. Mixing them up is a common beginner mistake.
+
+### Logical
+- `and` — both sides must be True
+- `or` — at least one side True
+- `not` — reverses True/False
+
+```python
+age = 20
+print(age >= 18 and age < 60)   # True
+```
 
 ## Conditions
 ```python
@@ -87,4 +118,4 @@ float("3.5")   # str -> float
 - `input()` always gives a string; convert before math.
 
 ---
-*Notes from my Python basics learning. Next: lab setup (VirtualBox + Kali VM), then Python for security tasks.*
+*Notes from my Python basics learning. Lab setup (VirtualBox + Kali VM) is done; next is Python for security tasks.*
