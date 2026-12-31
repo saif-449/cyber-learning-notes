@@ -2,7 +2,7 @@
 
 My personal notes while learning Cyber Security step by step.
 CST diploma student at Mymensingh Polytechnic Institute, Bangladesh.
-Goal: Professional Penetration Tester (Web/API Pentesting + Cloud Security, then AppSec).
+Goal: AI Security Engineer — entering through Web/API Pentesting, then LLM/AI Security, Cloud Security and AppSec.
 
 ## Topics
 
@@ -15,11 +15,13 @@ Goal: Professional Penetration Tester (Web/API Pentesting + Cloud Security, then
 | Recon & Enumeration | — | ⬜ Planned |
 | Web Application Security | — | ⬜ Planned |
 | API Security | — | ⬜ Planned |
+| LLM / AI Security | — | ⬜ Planned |
 | Cloud Security | — | ⬜ Planned |
+| AppSec | — | ⬜ Planned |
 
 ## Roadmap
 
-Networking ✅ → Linux Basics ✅ → Python Basics ✅ → Lab Setup ✅ → Recon → Web Security → API Security → Cloud Security → AppSec
+Networking ✅ → Linux Basics ✅ → Python Basics ✅ → Lab Setup ✅ → Recon → Web Security → API Security → LLM/AI Security → Cloud Security → AppSec
 
 ## How I Use This Repo
 
