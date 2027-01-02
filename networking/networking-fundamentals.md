@@ -18,8 +18,25 @@ Types: LAN (small area, like home/office), WAN (large area, like the internet), 
 
 ## DNS (Domain Name System)
 - Converts domain names to IP addresses. `google.com` → IP
-- Like a phonebook of the internet.
-- Common record types: A (IPv4), AAAA (IPv6), CNAME (alias), MX (mail).
+- Like a phonebook of the internet: people remember names, computers connect to numbers.
+- DNS normally uses port 53 (UDP, and TCP for large replies).
+
+Common record types:
+
+| Record | Points to | Example use |
+|---|---|---|
+| A | An IPv4 address | `example.com` → `93.184.216.34` |
+| AAAA | An IPv6 address | `example.com` → an IPv6 address |
+| CNAME | Another domain name (alias) | `www.example.com` → `example.com` |
+| MX | A mail server | Where email for the domain should go |
+| TXT | Plain text | Often used to prove domain ownership or publish mail rules |
+| NS | A name server | Which servers answer DNS questions for the domain |
+
+- **TTL (Time To Live):** how long a DNS answer may be cached before asking again. A short TTL means changes spread faster; a long TTL means fewer lookups.
+- A CNAME points to a *name*, not directly to an IP — that name is then looked up again.
+- Quick check from a terminal: `nslookup example.com` shows the address DNS returns.
+
+Why this matters for security learning: DNS answers decide where traffic actually goes, so wrong or stale records can send users to the wrong server. Checking records is a basic first step when understanding a domain.
 
 ## TCP vs UDP
 | TCP | UDP |
